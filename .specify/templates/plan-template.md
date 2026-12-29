@@ -31,7 +31,11 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **I. Minimalist & Clean Design**: Is the approach the simplest possible solution?
+- [ ] **II. Simple & Modern Architecture**: Does it follow current AI patterns without bloat?
+- [ ] **III. Reliable Form Interaction**: How is validation and verification handled? (NON-NEGOTIABLE)
+- [ ] **IV. Modular Tooling**: Is the feature independently testable and decoupled?
+- [ ] **V. Scalable Guidance**: Are documentation and versioning steps included in the plan?
 
 ## Project Structure
 

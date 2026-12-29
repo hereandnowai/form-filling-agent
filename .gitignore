@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Playwright
+playwright-report/
+test-results/
+
+# Pytest
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Screenshots from agent
+screenshots/
+!.env.example
+*.pem
+*.p12
+*.pfx
+node_modules/
+venv*/
+.venv*/
+.terraform/
+.turbo/
+.next/
+.cache/
+/dist/
+/build/
+*.log
